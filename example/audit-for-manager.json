@@ -1,0 +1,99 @@
+{
+  "type": "SYSCALL",
+  "msg": "audit(1795263186.531:536):",
+  "arch": "c000003e",
+  "syscall": "92",
+  "success": "yes",
+  "exit": "0",
+  "a0": "57c3aa7f3ba0",
+  "a1": "0",
+  "a2": "5",
+  "a3": "57c3aa7f3ba0",
+  "items": "1",
+  "ppid": "1546",
+  "pid": "3160",
+  "auid": "1000",
+  "uid": "1000",
+  "gid": "1000",
+  "euid": "0",
+  "suid": "0",
+  "fsuid": "0",
+  "egid": "1000",
+  "sgid": "1000",
+  "fsgid": "1000",
+  "tty": "tty1",
+  "ses": "1",
+  "comm": "sudo",
+  "exe": "/usr/lib/cargo/bin/sudo",
+  "subj": "unconfined",
+  "key": "chck_chmod",
+  "ARCH": "x86_64",
+  "SYSCALL": "chown",
+  "AUID": "ubuntu",
+  "UID": "ubuntu",
+  "GID": "ubuntu",
+  "EUID": "root",
+  "SUID": "root",
+  "FSUID": "root",
+  "EGID": "ubuntu",
+  "SGID": "ubuntu",
+  "FSGID": "ubuntu",
+  "cwd": "/home/ubuntu",
+  "paths": [
+    {
+      "name": "/etc/passwd",
+      "inode": "1048327",
+      "mode": "0100644",
+      "nametype": "NORMAL"
+    },
+    {
+      "name": "/etc/group",
+      "inode": "1047245",
+      "mode": "0100644",
+      "nametype": "NORMAL"
+    },
+    {
+      "name": "/etc/shadow",
+      "inode": "1047244",
+      "mode": "0100640",
+      "nametype": "NORMAL"
+    },
+    {
+      "name": "/etc/passwd",
+      "inode": "1048327",
+      "mode": "0100644",
+      "nametype": "DELETE"
+    },
+    {
+      "name": "/etc/passwd",
+      "inode": "1048328",
+      "mode": "0100644",
+      "nametype": "CREATE"
+    },
+    {
+      "name": "/etc/shadow",
+      "inode": "1047244",
+      "mode": "0100640",
+      "nametype": "DELETE"
+    },
+    {
+      "name": "/etc/shadow",
+      "inode": "1048327",
+      "mode": "0100640",
+      "nametype": "CREATE"
+    },
+    {
+      "name": "/etc/group",
+      "inode": "1047245",
+      "mode": "0100644",
+      "nametype": "DELETE"
+    },
+    {
+      "name": "/etc/group",
+      "inode": "1047244",
+      "mode": "0100644",
+      "nametype": "CREATE"
+    }
+  ],
+  "proctitle": "7375646F007573657261646400696B616E"
+}
