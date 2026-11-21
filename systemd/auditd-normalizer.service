@@ -5,7 +5,7 @@ Wants=auditd.service
 
 [Service]
 Type=simple
-ExecStart=/bin/bash -c '/usr/bin/tail -F /var/log/audit/audit.log | /usr/bin/python3 /var/ossec/normalizer/audit-normalizer.py'
+ExecStart=/bin/bash -c '/usr/bin/tail -F /var/log/audit/audit.log | /usr/bin/python3 /var/ossec/normalizer/auditd-normalizer.py'
 Restart=always
 RestartSec=5
 
