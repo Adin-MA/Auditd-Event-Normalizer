@@ -167,47 +167,6 @@ The normalizer is designed to reduce redundant audit records forwarded to the SI
 
 ---
 
-## Current Status
-
-**Current Version: v1.0.0 — Initial Release**
-
-### Highlights
-
-- Audit event aggregation
-- Monitored path and Auditd key filtering
-- System and process information extraction
-- Activity classification
-- Structured JSON output
-- systemd service deployment
-- Wazuh integration
-
----
-
-## What's New in v1.0.0
-
-- Implemented Auditd event grouping using timestamps and serial IDs.
-- Added filtering for monitored paths and selected Auditd keys.
-- Implemented extraction of syscall, filesystem, working directory, and process information.
-- Added process title decoding and command-line reconstruction.
-- Implemented activity classification for monitored security-related events.
-- Generated compact JSON output for SIEM ingestion.
-- Added systemd service configuration for automated execution.
-
----
-
-## Maintenance
-
-The normalizer is considered feature-complete for its current scope. Future updates will primarily focus on:
-
-- Bug fixes
-- Reliability improvements
-- Compatibility updates
-- Minor adjustments to existing functionality
-
-Major feature development is not currently planned.
-
----
-
 ## Notes
 
 This project is a standalone Linux Audit event processing tool developed for security monitoring, log optimization, and SIEM integration.
